@@ -12,7 +12,7 @@ PIDroneAndroid는 수평계를 포함하고 있는 PIDrone 조종 안드로이�
 	- Class ControllerActivity
 	- Class Joystick
 		- Class DrawCanvas
-	- Joystick의 pitch, roll, yaw, thr 값의 범위 조정
+	- Joystick의 pitch, roll, yaw, thr 값의 범위 조정(추가 예정)
 - Network
 	- Class PacketVO
 	- Class TCPThread
