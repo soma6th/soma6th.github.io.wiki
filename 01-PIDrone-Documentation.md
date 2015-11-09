@@ -38,8 +38,10 @@ PIDrone을 만들기 위해 필요한 부품을 설명한다.
 
 
 ## Raspberry pi pin 연결 ##
+> 추가 예정
 
 ## Sensor Board ##
+> 추가 예정
 
 ## N100mini를 이용해 Raspberry pi를 ap로 만들기 ## 
 
