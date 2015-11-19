@@ -39,7 +39,9 @@ PIDrone을 만들기 위해 필요한 부품을 설명한다.
 
 
 ## Raspberry pi pin 연결 ##
-> 추가 예정
+> <img src="http://i.imgur.com/vkFKQ0X.png">
+
+> <img srsc="http://i.imgur.com/qJ76836.png">
 
 ## Sensor Board ##
 > 추가 예정
